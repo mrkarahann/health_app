@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "HAFTA2",
-    "slug": "HAFTA2",
+    "name": "Sağlık Takip",
+    "slug": "saglik-takip",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -15,6 +15,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.sagliktakip.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -24,6 +25,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "71c65b36-7043-402f-8b9c-19a947c3d239"
+      }
     }
   }
 }
